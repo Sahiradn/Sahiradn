@@ -25,9 +25,9 @@ With a background in Telecommunication Engineering, I aim to apply my knowledge 
 <div>
 <img src="https://img.shields.io/badge/-Fortinet_NSE_1-EE3124?&style=for-the-badge&logo=Fortinet&logoColor=white" />
 <img src="https://img.shields.io/badge/-Fortinet_NSE_2-EE3124?&style=for-the-badge&logo=Fortinet&logoColor=white" />
-<img src="https://img.shields.io/badge/-A%2B-4D4D4D?&style=for-the-badge&logo=CompTIA&logoColor=white" />
-<img src="https://img.shields.io/badge/-CDSA-006400?&style=for-the-badge&logoColor=white" />
-<img src="https://img.shields.io/badge/-CCD-000080?&style=for-the-badge&logoColor=white" />
+<img src="https://img.shields.io/badge/LinkedIn%20Learning-Network%20Security-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+<img src="https://img.shields.io/badge/LinkedIn%20Learning-Learning%20Subnetting-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+<img src="https://img.shields.io/badge/LinkedIn%20Learning-Networking%20Basics-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </div>
 
 ## Projects
