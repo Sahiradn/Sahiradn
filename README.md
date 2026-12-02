@@ -12,7 +12,7 @@ With a background in Telecommunication Engineering, I aim to apply my knowledge 
 
 | Skill                                         | Associated Project         |
 |-----------------------------------------------|----------------------------|
-| SIEM Implementation and Log Analysis          | <a href="https://google.com">Detection Lab</a>|
+| SIEM Implementation & Custom Dashboarding        | <a href="https://github.com/Sahiradn/SIEM-Implementation-Custom-Dashboarding/tree/main">SIEM Implementation & Custom Dashboarding</a>|
 | Network Traffic Monitoring and Attack Detection | <a href="https://google.com">Detection Lab</a>|
 | Security Automation with Shuffle SOAR         | SOC Automation Lab|
 | Incident Response Planning and Execution      | SOC Automation Lab|
@@ -53,5 +53,5 @@ With a background in Telecommunication Engineering, I aim to apply my knowledge 
 </div>
 
 ## Projects
-- Detection Lab
+- <a href="https://github.com/Sahiradn/SIEM-Implementation-Custom-Dashboarding/tree/main">SIEM Implementation & Custom Dashboarding</a>
 - SOC Automation Project
