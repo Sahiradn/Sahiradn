@@ -1,5 +1,4 @@
 # Hello, I'm Sahira D.N. 
-<a href="https://linkedin.com/sahiranafisa1515"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
 Hi! I'm a Telecommunication Engineering graduate with a strong interest in cybersecurity, particularly network security and threat detection. I enjoy exploring new technologies and developing my technical skills through hands-on projects.
 
